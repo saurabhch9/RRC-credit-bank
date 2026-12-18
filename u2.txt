@@ -1,3 +1,7 @@
+//task 3
+practice linux command .
+
+
 task 1
 i'm updating new file. 
 while doing git hub practice.
