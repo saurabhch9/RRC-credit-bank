@@ -1,3 +1,12 @@
+task 3
+practice AWS services
+IAM 
+EC2
+Elastic beanstack
+
+
+
+
 this task 1
 i'm updating new file. 
 while doing git hub practice.
