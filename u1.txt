@@ -2,3 +2,8 @@ age
 i = 100;
 string = 110;
 f = 20;
+
+this new data 
+a = 10
+b = 20
+c = a+b
